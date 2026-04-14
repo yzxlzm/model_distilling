@@ -1,0 +1,5 @@
+transformers>=4.38.0
+peft>=0.8.2
+bitsandbytes>=0.42.0
+accelerate>=0.27.0
+pandas

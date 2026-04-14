@@ -1,0 +1,11 @@
+# Ignore model weights
+*.pt
+*.pth
+*.bin
+*.h5
+*.safetensors*
+*.csv
+Qwen/
+deepseek/
+qwen_lora_ml/
+/weights/

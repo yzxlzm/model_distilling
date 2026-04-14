@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "model_distilling",
+			"path": "."
+		},
+		{
+			"name": "Qwen",
+			"path": "../../Qwen"
+		},
+		{
+			"name": "deepseek",
+			"path": "../../deepseek"
+		}
+	],
+	"settings": {}
+}
